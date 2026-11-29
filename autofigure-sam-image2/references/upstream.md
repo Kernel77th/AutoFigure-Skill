@@ -1,5 +1,7 @@
 # Upstream relationship and limitations
 
+This is an unofficial Codex Skill adaptation of the workflow described by Zhen Lin et al. and published by ResearAI. [AutoFigure-Edit upstream repository](https://github.com/ResearAI/AutoFigure-Edit) · [AutoFigure-Edit paper (ACL 2026)](https://aclanthology.org/2026.acl-demo.6/)
+
 ## Source basis
 
 - AutoFigure-Edit: `https://github.com/ResearAI/AutoFigure-Edit` (MIT). Its v1.1 workflow can import a user-supplied stage-1 raster image and continue from SAM3, but the complete upstream pipeline also uses RMBG-2.0 and remote multimodal providers for SVG reconstruction and optimization.
