@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoFigure SAM + Editable PPT"
+  short_description: "Sharp SAM3 icons with editable PPT audits"
+  default_prompt: "Use $autofigure-sam-image2 to create a complete Arial-only scientific figure with sharp high-resolution icons, local SAM3 cutouts, and audits for icon DPI, native PPT objects, picture counts, and fonts."

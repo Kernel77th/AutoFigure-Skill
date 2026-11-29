@@ -1,0 +1,10 @@
+{
+  "python": "C:\\path\\to\\autofigure-sam3\\python.exe",
+  "sam3_source": "C:\\path\\to\\sam3",
+  "checkpoint": "C:\\path\\to\\sam3.pt",
+  "checkpoint_repo": "facebook/sam3",
+  "checkpoint_bytes": null,
+  "checkpoint_sha256": "",
+  "sam3_git_commit": "",
+  "token_persisted": false
+}

@@ -1,0 +1,13 @@
+/runtime/
+/audit/
+/dist/
+/WSI-Workflow/
+/autofigure-sam-image2/references/local_runtime.json
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.safetensors
+.env
+.env.*
