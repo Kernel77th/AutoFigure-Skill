@@ -8,6 +8,8 @@
 
 ## 安装
 
+**本地运行 SAM3 通常需要支持 CUDA 的 NVIDIA GPU 和 GPU 版 PyTorch。** CPU 模式可能很慢。 [Meta SAM3 官方安装要求](https://github.com/facebookresearch/sam3#installation)
+
 克隆仓库或在 GitHub 下载 ZIP，进入包含安装脚本的目录，在 Windows PowerShell 运行：
 
 ```powershell

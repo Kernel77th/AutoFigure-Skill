@@ -44,7 +44,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -CodexHome "D:\CodexHome"
 
 ## 二、安装本地 SAM3
 
-截至 2026-11-27，Meta 官方要求为 Python 3.12+、PyTorch 2.7+、CUDA 12.6+ GPU。官方 README 当前示例使用 PyTorch 2.10.0 与 CUDA 12.8 wheels。不同显卡驱动应选择匹配的 PyTorch/CUDA 构建。
+**本地分割通常需要支持 CUDA 的 NVIDIA GPU，以及启用 CUDA 的 GPU 版 PyTorch。** Meta 官方安装要求为 Python 3.12+、PyTorch 2.7+ 和 CUDA 12.6+。下方安装命令使用官方示例中的 CUDA 12.8 构建，可按显卡驱动调整。纯 CPU 模式可能很慢。 [Meta SAM3 官方安装要求](https://github.com/facebookresearch/sam3#installation)
 
 ```powershell
 conda create -n autofigure-sam3 python=3.12 -y
@@ -54,6 +54,12 @@ python -m pip install torch==2.10.0 torchvision --index-url https://download.pyt
 git clone https://github.com/facebookresearch/sam3.git C:\AI\sam3
 Set-Location C:\AI\sam3
 python -m pip install -e .
+```
+
+在同一个环境执行以下命令。返回 `True` 表示 PyTorch 能使用 CUDA。
+
+```powershell
+python -c "import torch; print(torch.cuda.is_available())"
 ```
 
 官方代码与要求：
